@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayam Bakar Ngebakar - Katalog Digital Resmi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/dist/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .category-pill.active {
+            background-color: #ef4444;
+            color: white;
+            border-color: #ef4444;
+            box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+        }
+
+        .product-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .product-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-overlay {
+            background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.7) 100%);
+        }
+
+        .logo-container {
+            background: white;
+            padding: 2px;
+            border-radius: 50%;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-lg border-b border-slate-100 shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="logo-container w-12 h-12 overflow-hidden flex items-center justify-center border border-slate-200">
+                    <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410020/1773114081_34ad07c7.png" 
+                         alt="Logo Ayam Bakar Ngebakar" 
+                         class="w-full h-full object-contain p-1">
+                </div>
+                <div>
+                    <h1 class="text-lg font-extrabold text-slate-900 leading-none tracking-tight uppercase italic text-red-600">Ngebakar</h1>
+                    <span class="text-[9px] font-black text-slate-500 tracking-[0.25em] uppercase">Ayam Bakar Autentik</span>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex gap-8 font-bold text-[10px] uppercase tracking-[0.15em] text-slate-500">
+                <a href="#" class="hover:text-red-600 transition">Beranda</a>
+                <a href="#katalog" class="hover:text-red-600 transition">Menu</a>
+                <a href="#kontak" class="hover:text-red-600 transition">Kontak</a>
+            </nav>
+
+            <div class="flex items-center">
+                <a href="https://wa.me/6287826026635" target="_blank" class="bg-red-600 text-white px-5 py-2.5 rounded-full text-[10px] font-black shadow-lg shadow-red-200 hover:bg-red-700 hover:-translate-y-0.5 transition-all">
+                    ORDER SEKARANG
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Utama -->
+    <section class="relative h-[500px] md:h-[650px] flex items-center overflow-hidden">
+        <div class="absolute inset-0 hero-overlay z-10"></div>
+        <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410020/1773114065_9a0534fa.png" 
+             alt="Banner Produk Ayam Bakar Ngebakar" 
+             class="absolute inset-0 w-full h-full object-cover">
+        
+        <div class="container mx-auto px-4 relative z-20">
+            <div class="max-w-2xl text-white">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 bg-white p-1 rounded-full shadow-xl">
+                        <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410020/1773114081_34ad07c7.png" alt="Mini Logo" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-white bg-red-600 px-4 py-1.5 rounded-full shadow-lg">Asli Anjatan Indramayu</span>
+                </div>
+                <h2 class="text-6xl md:text-8xl font-black mb-6 leading-[0.85] tracking-tighter italic text-nowrap">SEGAR & <br><span class="text-red-600 not-italic">NIKMAT!</span></h2>
+                <p class="text-sm md:text-xl opacity-95 mb-10 max-w-md leading-relaxed font-semibold drop-shadow-lg italic">Perpaduan ayam bakar bumbu meresap dan minuman segar khas Kadmiri Dwiyanti Agustin.</p>
+                <div class="flex flex-wrap gap-5">
+                    <a href="#katalog" class="bg-white text-slate-950 px-10 py-4 rounded-full font-black text-xs uppercase tracking-[0.2em] shadow-2xl hover:bg-red-600 hover:text-white transition-all duration-500">
+                        Lihat Menu
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Katalog Menu -->
+    <section class="py-16 bg-white border-b border-slate-100" id="katalog">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-xl mx-auto mb-12">
+                <h3 class="text-3xl font-black text-slate-900 tracking-tighter italic uppercase mb-3">Menu <span class="text-red-600 text-4xl">Pilihan</span></h3>
+                <p class="text-slate-500 text-sm font-medium italic italic">Dibuat dengan bahan berkualitas dan foto asli produk.</p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-3 mb-16" id="category-filters">
+                <button onclick="filterMenu('semua')" class="category-pill active px-8 py-3 rounded-2xl border border-slate-100 text-[10px] font-black uppercase tracking-widest transition-all">Semua</button>
+                <button onclick="filterMenu('makanan')" class="category-pill px-8 py-3 rounded-2xl border border-slate-100 text-[10px] font-black uppercase tracking-widest transition-all">Makanan</button>
+                <button onclick="filterMenu('minuman')" class="category-pill px-8 py-3 rounded-2xl border border-slate-100 text-[10px] font-black uppercase tracking-widest transition-all">Minuman</button>
+            </div>
+
+            <!-- Grid Produk -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8" id="product-grid">
+                <!-- Diisi via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white pt-24 pb-12" id="kontak">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-16 mb-24">
+                <div class="md:col-span-5">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="w-16 h-16 bg-white p-2 rounded-2xl flex items-center justify-center shadow-2xl">
+                             <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410020/1773114081_34ad07c7.png" alt="Logo Footer" class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <h4 class="text-2xl font-black italic tracking-tighter leading-none text-white">AYAM BAKAR</h4>
+                            <span class="text-xs font-bold text-red-600 tracking-[0.4em] uppercase text-nowrap">Ngebakar Anjatan</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed max-w-sm mb-10 italic">
+                        Menyajikan hidangan ayam bakar berkualitas tinggi di wilayah Anjatan, Indramayu. Kepuasan Anda adalah prioritas kami.
+                    </p>
+                    <div class="flex gap-5">
+                        <a href="https://wa.me/6287826026635" class="w-12 h-12 bg-slate-900 border border-slate-800 rounded-2xl flex items-center justify-center hover:bg-green-600 transition-all duration-300 group shadow-lg">
+                            <i class="fab fa-whatsapp text-xl group-hover:scale-110"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-span-4">
+                    <h5 class="text-[10px] font-black uppercase tracking-[0.3em] text-red-600 mb-10 text-nowrap">Informasi Kontak</h5>
+                    <div class="space-y-8">
+                        <div class="flex gap-5">
+                            <div class="w-11 h-11 bg-slate-900 rounded-xl flex items-center justify-center text-red-500 shrink-0">
+                                <i class="fas fa-map-marker-alt text-lg"></i>
+                            </div>
+                            <div>
+                                <h6 class="text-xs font-bold text-white mb-1">Lokasi Kami</h6>
+                                <p class="text-slate-400 text-sm italic italic">Anjatan, Indramayu, Jawa Barat</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-5">
+                            <div class="w-11 h-11 bg-slate-900 rounded-xl flex items-center justify-center text-red-500 shrink-0">
+                                <i class="fas fa-phone-alt text-lg"></i>
+                            </div>
+                            <div>
+                                <h6 class="text-xs font-bold text-white mb-1">WhatsApp Admin</h6>
+                                <p class="text-slate-400 text-sm font-black text-lg">087826026635</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-3">
+                    <h5 class="text-[10px] font-black uppercase tracking-[0.3em] text-red-600 mb-10 text-nowrap">Pemilik UMKM</h5>
+                    <div class="bg-slate-900 p-6 rounded-3xl border border-slate-800 mb-6 shadow-xl">
+                        <p class="text-[8px] text-slate-500 font-bold uppercase tracking-widest mb-2 italic">Official Owner</p>
+                        <span class="text-white font-black text-lg block italic italic leading-tight uppercase">Kadmiri Dwiyanti Agustin</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-12 border-t border-slate-900 flex justify-center">
+                <p class="text-[10px] text-slate-600 uppercase tracking-[0.25em] font-black italic italic text-center">
+                    &copy; 2024 Ngebakar - Ayam Bakar Autentik Indramayu.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Database Produk (Foto Diperbarui dengan Link Anda)
+        const products = [
+            { 
+                id: 1, 
+                category: 'makanan', 
+                name: 'Ayam Bakar Madu', 
+                price: 25000, 
+                img: 'https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410020/1773114000_8dd580ee.jpg', 
+                badge: 'BEST SELLER' 
+            },
+            { 
+                id: 2, 
+                category: 'makanan', 
+                name: 'Ayam Bakar Asam Manis', 
+                price: 25000, 
+                img: 'https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410020/1773114053_196e1fb4.jpg', 
+                badge: '' 
+            },
+            { 
+                id: 3, 
+                category: 'makanan', 
+                name: 'Ayam Bakar Sambal Matah', 
+                price: 28000, 
+                img: 'https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410020/1773114043_d979c1ed.jpg', 
+                badge: 'PEDAS' 
+            },
+            { 
+                id: 4, 
+                category: 'makanan', 
+                name: 'Ayam Bakar Penyet', 
+                price: 23000, 
+                img: 'https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410020/1773114033_933541aa.jpg', 
+                badge: '' 
+            },
+            { 
+                id: 5, 
+                category: 'minuman', 
+                name: 'Le Minerale Segar', 
+                price: 5000, 
+                img: 'https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410020/1773168551_8ab032bb.jpg', 
+                badge: 'DINGIN' 
+            },
+            { 
+                id: 6, 
+                category: 'minuman', 
+                name: 'Es Teh Manis', 
+                price: 5000, 
+                img: 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=500&q=80', 
+                badge: '' 
+            },
+            { 
+                id: 7, 
+                category: 'minuman', 
+                name: 'Es Teh Tawar', 
+                price: 3000, 
+                img: 'https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410020/1773168516_39a83567.jpg', 
+                badge: '' 
+            },
+            { 
+                id: 8, 
+                category: 'minuman', 
+                name: 'Es Jeruk Segar', 
+                price: 8000, 
+                img: 'https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=500&q=80', 
+                badge: '' 
+            }
+        ];
+
+        const ownerWhatsApp = '6287826026635';
+
+        function renderProducts(filter = 'semua') {
+            const grid = document.getElementById('product-grid');
+            grid.innerHTML = '';
+            const filtered = filter === 'semua' ? products : products.filter(p => p.category === filter);
+            
+            filtered.forEach(p => {
+                grid.innerHTML += `
+                    <div class="product-card bg-white rounded-[2.5rem] overflow-hidden border border-slate-100 flex flex-col group p-2 shadow-sm">
+                        <div class="relative overflow-hidden h-48 md:h-64 rounded-[2rem]">
+                            ${p.badge ? `<span class="absolute top-4 left-4 bg-red-600 text-white text-[8px] font-black px-4 py-1.5 rounded-full z-10 italic italic uppercase tracking-widest">${p.badge}</span>` : ''}
+                            <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                        </div>
+                        <div class="p-6">
+                            <p class="text-[9px] text-red-600 font-black uppercase tracking-[0.3em] italic italic mb-2">${p.category}</p>
+                            <h4 class="font-black text-slate-900 mb-5 text-base md:text-xl italic italic uppercase tracking-tighter">${p.name}</h4>
+                            <div class="flex items-center justify-between pt-5 border-t border-slate-50">
+                                <div>
+                                    <span class="text-slate-950 font-black text-lg md:text-xl italic italic">Rp ${p.price.toLocaleString('id-ID')}</span>
+                                </div>
+                                <a href="https://wa.me/${ownerWhatsApp}?text=Halo Ngebakar! Saya ingin pesan ${p.name}" target="_blank"
+                                   class="bg-slate-950 text-white w-12 h-12 rounded-2xl flex items-center justify-center hover:bg-green-600 transition-all duration-500 shadow-xl">
+                                    <i class="fab fa-whatsapp text-xl"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function filterMenu(category) {
+            document.querySelectorAll('.category-pill').forEach(btn => {
+                btn.classList.remove('active');
+                if(btn.innerText.toLowerCase().includes(category)) btn.classList.add('active');
+            });
+            renderProducts(category);
+        }
+
+        window.onload = () => renderProducts();
+    </script>
+</body>
+</html>
